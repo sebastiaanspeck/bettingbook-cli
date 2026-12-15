@@ -31,7 +31,7 @@ jobs:
         with:
           python-version: '3.12'
           cache: 'pip'
-      - uses: psf/black@258e7dbf348bc23cb70b8cdf693481c04634ebcc # v25.1.0
+      - uses: psf/black@d90b523343f036139c25bec90a5f3cc13945b33f # v25.1.0
         with:
           src: "./src"
       - uses: py-actions/flake8@777f3c125938bc6e01d737c6306ecee8728cff24 # v2.3.0
